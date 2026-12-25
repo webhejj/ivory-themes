@@ -1,0 +1,34 @@
+# Machines, containers and network gear of one's own, with product logos from selfh.st and Kubernetes' own icons for what
+# runs in a cluster. Read by Ivory (`theme:` in ivory.yaml). A type not listed keeps Ivory's own icon.
+#
+# A product is an element's own icon, not a type: ivory set Grafana --prop icon=app:grafana
+sets:
+  app: ../sets/selfhst.json
+  k8s: ../sets/k8s.json
+
+# with a product's logo as the icon, the words under the name say what it runs as: LXC, Container, Virtual Machine
+serviceNames: true
+
+icons:
+  ProxmoxCluster: app:proxmox
+  ProxmoxNode: app:proxmox
+  DockerHost: app:docker
+  KubernetesCluster: app:kubernetes
+
+  KubernetesNamespace: k8s:namespace
+  KubernetesNodePool: k8s:worker-node
+  KubernetesWorkload: k8s:deployment
+  KubernetesCronJob: k8s:cronjob
+  KubernetesJob: k8s:job
+  KubernetesService: k8s:service
+  # the set has no gateway, an ingress is the closest
+  KubernetesGateway: k8s:ingress
+  KubernetesPersistentVolume: k8s:persistentvolume
+  KubernetesSecret: k8s:secret
+  KubernetesServiceAccount: k8s:serviceaccount
+
+colours:
+  Compute: "#3D4B5C"
+  KubernetesDatabaseCluster: "#326CE5"
+  VirtualMachine: "#3D4B5C"
+  LinuxContainer: "#6B5B2E"
