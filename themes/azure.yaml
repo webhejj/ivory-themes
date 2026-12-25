@@ -30,6 +30,7 @@ icons:
   AzureAPIManagement: ms:api-management-services
   AzureLoadBalancer: ms:load-balancers
   AzurePublicIP: ms:public-ip-addresses
+  AzureDNSZone: ms:dns-zones
   AzureNATGateway: ms:nat
   AzureNetworkSecurityGroup: ms:network-security-groups
   AzurePrivateEndpoint: ms:private-endpoints
@@ -51,12 +52,19 @@ icons:
   AzureApplicationInsights: ms:application-insights
   # not in Microsoft's set: AzureAvailabilityZone, AzureMonitorWorkspace, AzureEntraID (it has a set of its own)
 
-  # Kubernetes; no icon there for a gateway or a database cluster
+  # Kubernetes; the set has no gateway, an ingress is the closest, and nothing for a database cluster
   KubernetesNamespace: k8s:namespace
   KubernetesNodePool: k8s:worker-node
   KubernetesWorkload: k8s:deployment
   KubernetesCronJob: k8s:cronjob
+  KubernetesJob: k8s:job
   KubernetesService: k8s:service
+  KubernetesGateway: k8s:ingress
   KubernetesPersistentVolume: k8s:persistentvolume
   KubernetesSecret: k8s:secret
   KubernetesServiceAccount: k8s:serviceaccount
+
+colours:
+  # Ivory's own icons, on a tile: not the red of security, which reads as a warning, and as part of the cluster
+  AzureEntraID: "#0078D4"
+  KubernetesDatabaseCluster: "#326CE5"
