@@ -1,8 +1,7 @@
-# Azure diagrams with Microsoft's icons, and Kubernetes' own for what runs in a cluster. Read by Ivory (`theme:` in
-# ivory.yaml). A type not listed keeps Ivory's own icon.
+# Azure diagrams with Microsoft's icons. Read by Ivory (`themes:` in ivory.yaml); add the kubernetes theme for what runs
+# in a cluster. A type not listed keeps Ivory's own icon.
 sets:
-  ms: ../sets/azure.json
-  k8s: ../sets/k8s.json
+  ms: icons.json
 
 # Microsoft asks for the service's name to be near its icon
 serviceNames: true
@@ -52,19 +51,6 @@ icons:
   AzureApplicationInsights: ms:application-insights
   # not in Microsoft's set: AzureAvailabilityZone, AzureMonitorWorkspace, AzureEntraID (it has a set of its own)
 
-  # Kubernetes; the set has no gateway, an ingress is the closest, and nothing for a database cluster
-  KubernetesNamespace: k8s:namespace
-  KubernetesNodePool: k8s:worker-node
-  KubernetesWorkload: k8s:deployment
-  KubernetesCronJob: k8s:cronjob
-  KubernetesJob: k8s:job
-  KubernetesService: k8s:service
-  KubernetesGateway: k8s:ingress
-  KubernetesPersistentVolume: k8s:persistentvolume
-  KubernetesSecret: k8s:secret
-  KubernetesServiceAccount: k8s:serviceaccount
-
 colours:
-  # Ivory's own icons, on a tile: not the red of security, which reads as a warning, and as part of the cluster
+  # Ivory's own icon, on a tile: not the red of security, which reads as a warning
   AzureEntraID: "#0078D4"
-  KubernetesDatabaseCluster: "#326CE5"

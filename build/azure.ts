@@ -1,4 +1,4 @@
-// Builds sets/azure.json (Iconify JSON) from Microsoft's Azure architecture icons, unpacked:
+// Builds azure/icons.json (Iconify JSON) from Microsoft's Azure architecture icons, unpacked:
 //
 //   bun build/azure.ts <folder of the unpacked zip> [version]
 //
@@ -68,6 +68,6 @@ const set = {
   width: SIZE, height: SIZE,
   icons: Object.fromEntries(names.map((n) => [n, icons[n]])),
 };
-const out = join(import.meta.dir, '..', 'sets', 'azure.json');
+const out = join(import.meta.dir, '..', 'azure', 'icons.json');
 writeFileSync(out, `${JSON.stringify(set, null, 1)}\n`);
 console.log(`${out}: ${names.length} icons from ${files.length} files${skipped ? `, ${skipped} left out` : ''}`);

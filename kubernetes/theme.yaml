@@ -1,0 +1,24 @@
+# What runs in a Kubernetes cluster, with Kubernetes' own icons. Read by Ivory (`themes:` in ivory.yaml), on its own or
+# beside another theme. A type not listed keeps Ivory's own icon.
+sets:
+  k8s: icons.json
+
+# the word under the name says what it is: Deployment, Job, Service
+serviceNames: true
+
+icons:
+  KubernetesNamespace: k8s:namespace
+  KubernetesNodePool: k8s:worker-node
+  KubernetesWorkload: k8s:deployment
+  KubernetesCronJob: k8s:cronjob
+  KubernetesJob: k8s:job
+  KubernetesService: k8s:service
+  # the set has no gateway, an ingress is the closest
+  KubernetesGateway: k8s:ingress
+  KubernetesPersistentVolume: k8s:persistentvolume
+  KubernetesSecret: k8s:secret
+  KubernetesServiceAccount: k8s:serviceaccount
+
+colours:
+  # nothing in the set for a database cluster: Ivory's own icon, on a tile of Kubernetes' blue
+  KubernetesDatabaseCluster: "#326CE5"

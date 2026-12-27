@@ -1,0 +1,21 @@
+# Machines, containers and network gear of one's own, with product logos from selfh.st. Read by Ivory (`themes:` in
+# ivory.yaml); add the kubernetes theme for what runs in a cluster. A type not listed keeps Ivory's own icon.
+#
+# A product is an element's own icon, not a type: ivory set Grafana --prop icon=app:grafana
+sets:
+  app: icons.json
+
+# with a product's logo as the icon, the words under the name say what it runs as: LXC, Container, Virtual Machine
+serviceNames: true
+
+icons:
+  ProxmoxCluster: app:proxmox
+  ProxmoxNode: app:proxmox
+  DockerHost: app:docker
+  KubernetesCluster: app:kubernetes
+
+colours:
+  # the category, not each type: a type's own colour would also colour its frame
+  Compute: "#3D4B5C"
+  VirtualMachine: "#3D4B5C"
+  LinuxContainer: "#6B5B2E"
